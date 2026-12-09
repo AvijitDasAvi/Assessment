@@ -1,0 +1,67 @@
+{
+  "app": {
+    "title": "Notice 101"
+  },
+  "notices": {
+    "title": "Notices",
+    "markAllRead": "Mark all read",
+    "newLabel": "New",
+    "unreadBadge": "{} unread notices",
+    "attachment": "Attachment",
+    "unread": "Unread",
+    "read": "Read"
+  },
+  "filters": {
+    "all": "All",
+    "unread": "Unread"
+  },
+  "categories": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{} min ago",
+    "hoursAgo": "{} h ago",
+    "yesterday": "Yesterday"
+  },
+  "states": {
+    "emptyTitle": "No notices yet",
+    "emptyMessage": "New notices from your school show up here",
+    "caughtUpTitle": "You're all caught up",
+    "caughtUpMessage": "There are no unread notices right now",
+    "emptyCategoryTitle": "Nothing here yet",
+    "emptyCategoryMessage": "Notices in this category show up here",
+    "errorTitle": "Couldn't load notices",
+    "errorMessage": "Check your connection and try again."
+  },
+  "actions": {
+    "retry": "Retry",
+    "undo": "Undo"
+  },
+  "swipe": {
+    "markRead": "Mark as read",
+    "markUnread": "Mark as unread"
+  },
+  "feedback": {
+    "markReadFailed": "Couldn't mark as read",
+    "markUnreadFailed": "Couldn't mark as unread",
+    "markAllFailed": "Couldn't mark all as read",
+    "refreshFailed": "Couldn't refresh notices",
+    "linkFailed": "Couldn't open the link",
+    "markedRead": "Marked as read",
+    "markedUnread": "Marked as unread"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "english": "English",
+    "bangla": "বাংলা",
+    "mockApi": "Mock API",
+    "mockApiHint": "Each failure happens once, on the next call",
+    "failNextLoad": "Fail next load",
+    "failNextSave": "Fail next save",
+    "emptyResponse": "Return no notices"
+  }
+}

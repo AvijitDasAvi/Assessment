@@ -1,0 +1,67 @@
+{
+  "app": {
+    "title": "নোটিশ ১০১"
+  },
+  "notices": {
+    "title": "নোটিশ",
+    "markAllRead": "সব পড়া হয়েছে",
+    "newLabel": "নতুন",
+    "unreadBadge": "{}টি অপঠিত নোটিশ",
+    "attachment": "সংযুক্তি",
+    "unread": "অপঠিত",
+    "read": "পঠিত"
+  },
+  "filters": {
+    "all": "সব",
+    "unread": "অপঠিত"
+  },
+  "categories": {
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "time": {
+    "justNow": "এইমাত্র",
+    "minutesAgo": "{} মিনিট আগে",
+    "hoursAgo": "{} ঘণ্টা আগে",
+    "yesterday": "গতকাল"
+  },
+  "states": {
+    "emptyTitle": "এখনও কোনো নোটিশ নেই",
+    "emptyMessage": "স্কুলের নতুন নোটিশ এখানে দেখা যাবে",
+    "caughtUpTitle": "সব নোটিশ পড়া শেষ",
+    "caughtUpMessage": "এই মুহূর্তে কোনো অপঠিত নোটিশ নেই",
+    "emptyCategoryTitle": "এখানে এখনও কিছু নেই",
+    "emptyCategoryMessage": "এই বিভাগের নোটিশ এখানে দেখা যাবে",
+    "errorTitle": "নোটিশ লোড করা যায়নি",
+    "errorMessage": "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।"
+  },
+  "actions": {
+    "retry": "আবার চেষ্টা",
+    "undo": "ফিরিয়ে নিন"
+  },
+  "swipe": {
+    "markRead": "পঠিত করুন",
+    "markUnread": "অপঠিত করুন"
+  },
+  "feedback": {
+    "markReadFailed": "পঠিত হিসেবে সংরক্ষণ করা যায়নি",
+    "markUnreadFailed": "অপঠিত হিসেবে সংরক্ষণ করা যায়নি",
+    "markAllFailed": "সব নোটিশ পঠিত করা যায়নি",
+    "refreshFailed": "নোটিশ রিফ্রেশ করা যায়নি",
+    "linkFailed": "লিংকটি খোলা যায়নি",
+    "markedRead": "পঠিত হিসেবে চিহ্নিত",
+    "markedUnread": "অপঠিত হিসেবে চিহ্নিত"
+  },
+  "settings": {
+    "title": "সেটিংস",
+    "language": "ভাষা",
+    "english": "English",
+    "bangla": "বাংলা",
+    "mockApi": "মক এপিআই",
+    "mockApiHint": "প্রতিটি ব্যর্থতা শুধু পরের কলে একবার ঘটবে",
+    "failNextLoad": "পরের লোড ব্যর্থ করুন",
+    "failNextSave": "পরের সংরক্ষণ ব্যর্থ করুন",
+    "emptyResponse": "কোনো নোটিশ ফেরত দেবেন না"
+  }
+}
